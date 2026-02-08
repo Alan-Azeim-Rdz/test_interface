@@ -1,0 +1,111 @@
+body{
+    background-color: gray;
+}
+
+header{
+    color: pink;
+    border-color: red;
+    font-size: 100px;
+    text-align: center;
+}
+
+button{
+    background-color: burlywood;
+    font-size: 30px;
+    border-color: black;
+}
+
+.contenetor{
+    text-align: center;
+}
+
+.number_1{
+    position: absolute;
+    left: 800px;
+}
+
+.number_2{
+    position: absolute;
+    left: 942px;
+}
+
+.number_3{
+    position: absolute;
+    left: 1080px;
+}
+
+.number_4{
+    position: absolute;
+    top: 250px;
+    left: 800px;
+}
+
+.number_5{
+    position: absolute;
+    top: 250px;
+    left: 942px;
+}
+
+.number_6{
+    position: absolute;
+    top: 250px;
+    left: 1080px;
+}
+
+.number_7{
+    position: absolute;
+    top: 380px;
+    left: 800px;
+}
+
+.number_8{
+    position: absolute;
+    top: 380px;
+    left: 942px;
+}
+
+.number_9{
+    position: absolute;
+    top: 380px;
+    left: 1080px;
+}
+
+.number_0{
+    position: absolute;
+    top: 380px;
+    left: 1200px;
+}
+
+.mas{
+    position: absolute;
+    left: 1200px;
+}
+
+.menos{
+    position: absolute;
+    top: 250px;
+    left: 1200px;
+}
+
+.multiplicacion{
+    position: absolute;
+    top: 380px;
+    left: 1200px;
+}
+
+.divicion{
+    position: absolute;
+    left: 1320px;
+}
+
+.resultado{
+    position: absolute;
+    top: 250px;
+    left: 1320px;
+}
+
+.mostrar_resultado{
+    position: absolute;
+     top: 380px;
+    left: 1320px;
+}
